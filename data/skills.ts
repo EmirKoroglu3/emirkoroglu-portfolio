@@ -1,7 +1,6 @@
 import {
   siDocker,
   siDotnet,
-  siFlask,
   siGit,
   siGithub,
   siHtml5,
@@ -11,7 +10,6 @@ import {
   siNodedotjs,
   siPostgresql,
   siPostman,
-  siPython,
   siReact,
   siTailwindcss,
   siTypescript,
@@ -37,8 +35,6 @@ export const skills = {
     { name: "C#", fallback: "code" },
     { name: ".NET", icon: siDotnet },
     { name: "Node.js", icon: siNodedotjs },
-    { name: "Python", icon: siPython },
-    { name: "Flask", icon: siFlask },
     { name: "REST APIs", fallback: "api" },
   ],
   database: [

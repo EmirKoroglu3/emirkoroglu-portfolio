@@ -8,6 +8,54 @@ export type CertificationRecord = {
 
 export const certificationRecords: CertificationRecord[] = [
   {
+    slug: "ai-coder-claude-code",
+    issuer: "Udemy",
+    issued: "2026-12",
+    url: "https://www.udemy.com/certificate/UC-84c8f2ac-a95c-4486-bc69-bcf22046517c/",
+  },
+  {
+    slug: "claude-code-practical-guide",
+    issuer: "Udemy",
+    issued: "2026-12",
+    url: "https://www.udemy.com/certificate/UC-69c04039-29f4-4d8a-97dc-f1af8b0e763b/",
+  },
+  {
+    slug: "claude-101",
+    issuer: "Anthropic",
+    issued: "2026-11",
+    url: "https://academy.claude.com/verify/d909c4d88092b23018a3265c389d1812",
+  },
+  {
+    slug: "claude-code-101",
+    issuer: "Anthropic",
+    issued: "2026-11",
+    url: "https://academy.claude.com/verify/e91b8aa3d08e5ffe8f3099931d076601",
+  },
+  {
+    slug: "generative-ai",
+    issuer: "Udemy",
+    issued: "2026-03",
+    url: "https://www.udemy.com/certificate/UC-c8e302ba-4a6f-4808-be42-79587d78d78d/",
+  },
+  {
+    slug: "react-redux",
+    issuer: "Udemy",
+    issued: "2026-01",
+    url: "https://www.udemy.com/certificate/UC-354ecb33-4c5d-44b9-b120-e948b017d810/",
+  },
+  {
+    slug: "docker-a-to-z",
+    issuer: "Udemy",
+    issued: "2025-12",
+    url: "https://www.udemy.com/certificate/UC-e14e65ad-3834-4ee0-8255-3fe98f2c5dc7/",
+  },
+  {
+    slug: "aspnet-core-security",
+    issuer: "Udemy",
+    issued: "2025-12",
+    url: "https://www.udemy.com/certificate/UC-473ffc3d-c73b-4716-a669-7873b7269b0c/",
+  },
+  {
     slug: "owasp-secure-coding",
     issuer: "Udemy",
     issued: "2025-11",
